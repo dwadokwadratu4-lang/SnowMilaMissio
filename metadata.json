@@ -1,0 +1,6 @@
+{
+  "name": "Akcja Zima: Michałowice 3D",
+  "description": "Zimowa gra zręcznościowo-strategiczna 3D w WebGL / Three.js osadzona w górskiej miejscowości Michałowice k. Piechowic. Odśnieżaj ulice, ratuj zakopane auta i utrzymuj przejezdność trasy autobusu MZK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
